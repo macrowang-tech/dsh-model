@@ -1,0 +1,42 @@
+{
+  "name": "model",
+  "version": "0.1.0",
+  "description": "白膜预演 —— 用方盒子和圆柱摆出三维空间，从任意机位出白膜图，交给画图模型上色。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "LICENSE",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/macrowang-tech/dsh-model.git"
+  },
+  "homepage": "https://github.com/macrowang-tech/dsh-model#readme",
+  "license": "MIT"
+}
